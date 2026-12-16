@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Viewer</title>
+  </head>
+  <body>
+    <header class="toolbar">
+      <button id="open-button" type="button" disabled>画像を開く</button>
+      <dl id="image-info" class="image-info" hidden>
+        <div><dt>ファイル</dt><dd id="info-name"></dd></div>
+        <div><dt>サイズ</dt><dd id="info-dimensions"></dd></div>
+        <div><dt>形式</dt><dd id="info-format"></dd></div>
+        <div><dt>容量</dt><dd id="info-file-size"></dd></div>
+      </dl>
+    </header>
+
+    <div id="error-banner" class="error-banner" role="alert" hidden>
+      <span id="error-message"></span>
+      <button id="error-close" type="button" aria-label="閉じる">×</button>
+    </div>
+
+    <main class="stage">
+      <p id="placeholder" class="placeholder">準備中…</p>
+      <img id="preview" class="preview" alt="" hidden />
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
