@@ -1,0 +1,19 @@
+[project]
+name = "image-viewer"
+version = "0.1.0"
+description = "画像を表示するWindows向けデスクトップアプリ（UI: Web / 処理: Python）"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pillow>=11.0",
+    "pywebview>=5.3",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
